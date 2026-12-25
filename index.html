@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIFEWISE AI | Your Personal Assistant</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a class="brand" href="/">LIFEWISE <span>AI</span></a>
+    <div>
+        <span id="welcome"></span>
+        <button id="logoutBtn" class="small-btn hidden" onclick="logout()">Logout</button>
+    </div>
+</header>
+
+<main class="container">
+
+    <section id="authSection" class="auth-card">
+        <div class="hero-icon">✦</div>
+        <p class="eyebrow">YOUR PERSONAL LIFE ASSISTANT</p>
+        <h1>Plan smarter.<br><span>Live better.</span></h1>
+        <p class="muted">A personal planning space designed around your goals.</p>
+
+        <div class="auth-tabs">
+            <button onclick="showAuth('login')" id="loginTab" class="active">Login</button>
+            <button onclick="showAuth('register')" id="registerTab">Register</button>
+        </div>
+
+        <form id="authForm">
+            <input id="nameInput" class="hidden" placeholder="Your name">
+            <input id="emailInput" type="email" placeholder="Email address" required>
+            <input id="passwordInput" type="password" placeholder="Password (8+ characters)" required>
+            <button type="submit" class="primary-btn" id="authSubmit">Login</button>
+        </form>
+        <p id="authMessage" class="message"></p>
+    </section>
+
+    <section id="dashboard" class="hidden">
+
+        <div class="welcome-card">
+            <p class="eyebrow">WELCOME TO YOUR SPACE</p>
+            <h1>Hello, <span id="userName">there</span>!</h1>
+            <p>Small steps today. Better possibilities tomorrow.</p>
+        </div>
+
+        <section class="section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">GET STARTED</p>
+                    <h2>What describes you?</h2>
+                </div>
+            </div>
+
+            <div class="category-grid">
+                <button class="category-card" onclick="selectCategory('student')">
+                    <span>🎓</span><strong>Student</strong><small>Study planning</small>
+                </button>
+                <button class="category-card" onclick="selectCategory('teacher')">
+                    <span>📚</span><strong>Teacher</strong><small>Lesson planning</small>
+                </button>
+                <button class="category-card" onclick="selectCategory('patient')">
+                    <span>🩺</span><strong>Patient</strong><small>Doctor search</small>
+                </button>
+                <button class="category-card" onclick="selectCategory('employee')">
+                    <span>💼</span><strong>Employee</strong><small>Work planning</small>
+                </button>
+                <button class="category-card" onclick="selectCategory('job_seeker')">
+                    <span>🚀</span><strong>Job Seeker</strong><small>Career preparation</small>
+                </button>
+                <button class="category-card" onclick="selectCategory('other')">
+                    <span>🌱</span><strong>Other</strong><small>Personal planning</small>
+                </button>
+            </div>
+        </section>
+
+        <section id="profileSection" class="panel hidden">
+            <p class="eyebrow">PERSONALIZE YOUR EXPERIENCE</p>
+            <h2 id="profileTitle">Your details</h2>
+            <form id="profileForm">
+                <div id="questionFields" class="question-grid"></div>
+                <button class="primary-btn" type="submit">Save My Details</button>
+            </form>
+            <p id="profileMessage" class="message"></p>
+            <button id="generateBtn" class="secondary-btn hidden" onclick="generatePlan()">Generate My Personalized Plan</button>
+        </section>
+
+        <section id="planSection" class="panel">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR PERSONAL ROUTINE</p>
+                    <h2>My Plans</h2>
+                </div>
+                <button class="small-btn" onclick="loadPlans()">Refresh</button>
+            </div>
+            <div id="plansList" class="plan-list">Your saved plans will appear here.</div>
+        </section>
+
+        <section id="taskSection" class="panel">
+            <p class="eyebrow">DAILY PROGRESS</p>
+            <h2>My Tasks</h2>
+            <div id="tasksList">Your tasks will appear here.</div>
+        </section>
+
+        <section id="doctorSection" class="panel hidden">
+            <p class="eyebrow">HEALTHCARE DIRECTORY</p>
+            <h2>Find a Healthcare Provider</h2>
+            <p class="muted">Search mapped clinics and doctor listings by specialty and location.</p>
+            <form id="doctorForm">
+                <input id="doctorSpecialty" placeholder="Specialty e.g. Dermatology" required>
+                <input id="doctorLocation" placeholder="City or area" required>
+                <button class="primary-btn">Search Listings</button>
+            </form>
+            <div id="doctorResults"></div>
+        </section>
+
+        <section class="panel chat-panel">
+            <p class="eyebrow">YOUR AI ASSISTANT</p>
+            <h2>Talk to LIFEWISE AI</h2>
+            <div id="chatMessages" class="chat-messages">
+                <div class="bubble assistant">Hello! What would you like help with today?</div>
+            </div>
+            <form id="chatForm" class="chat-form">
+                <input id="chatInput" placeholder="Ask me anything about your goals..." required>
+                <button class="primary-btn">Send</button>
+            </form>
+            <p class="muted tiny">AI responses can be inaccurate. Check important information with trusted professionals.</p>
+        </section>
+
+    </section>
+</main>
+
+<footer>
+    <p>LIFEWISE AI · Plan with purpose.</p>
+</footer>
+
+<script src="/script.js"></script>
+</body>
+</html>

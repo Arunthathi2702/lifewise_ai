@@ -1,0 +1,45 @@
+{
+  "student": [
+    {"key": "education", "label": "School or College name?"},
+    {"key": "year", "label": "Which class or year are you studying?"},
+    {"key": "subjects", "label": "Enter your subjects (comma separated)."},
+    {"key": "difficult", "label": "Which subjects are difficult for you?"},
+    {"key": "exam_date", "label": "When is your next exam?"},
+    {"key": "study_hours", "label": "How many hours can you study daily?"},
+    {"key": "goal", "label": "What is your academic goal?"}
+  ],
+  "teacher": [
+    {"key": "department", "label": "Which department do you teach?"},
+    {"key": "subjects", "label": "Which subjects do you handle?"},
+    {"key": "classes", "label": "Which classes do you teach?"},
+    {"key": "syllabus", "label": "Enter the syllabus or topics to cover."},
+    {"key": "working_hours", "label": "What are your working hours?"},
+    {"key": "goal", "label": "What is your teaching goal?"}
+  ],
+  "patient": [
+    {"key": "specialty", "label": "Which medical specialist are you looking for?"},
+    {"key": "location", "label": "Which city or area should we search in?"},
+    {"key": "appointment_date", "label": "Preferred appointment date?"},
+    {"key": "notes", "label": "Any questions you want to ask the doctor?"}
+  ],
+  "employee": [
+    {"key": "role", "label": "What is your job role?"},
+    {"key": "work_hours", "label": "What are your working hours?"},
+    {"key": "responsibilities", "label": "What are your main responsibilities?"},
+    {"key": "challenge", "label": "What is your biggest work challenge?"},
+    {"key": "goal", "label": "What do you want to achieve?"}
+  ],
+  "job_seeker": [
+    {"key": "qualification", "label": "What is your qualification?"},
+    {"key": "skills", "label": "What skills do you have?"},
+    {"key": "target_job", "label": "Which job role are you interested in?"},
+    {"key": "daily_hours", "label": "How much time can you prepare daily?"},
+    {"key": "goal", "label": "What is your career goal?"}
+  ],
+  "other": [
+    {"key": "goal", "label": "What is your main personal goal?"},
+    {"key": "activities", "label": "What activities do you do daily?"},
+    {"key": "available_time", "label": "How much free time do you have?"},
+    {"key": "challenge", "label": "What would you like help organizing?"}
+  ]
+}
